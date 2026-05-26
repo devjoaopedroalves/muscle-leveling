@@ -1,0 +1,43 @@
+==========================================================
+   SISTEMA HUNTER - MUSCLE LEVELING (DETALHES TÉCNICOS)
+==========================================================
+
+1. VISÃO GERAL
+O Muscle Leveling é um SaaS fitness gamificado desenvolvido para 
+transformar o treino convencional em uma jornada de RPG (estilo Solo Leveling).
+O sistema foca em imersão visual, progressão de atributos e ranking social.
+
+2. TECNOLOGIAS (STACK)
+- Frontend: React 18 + TypeScript + Vite.
+- Estado: Zustand (com persistência local e sincronização automática).
+- Estilização: Vanilla CSS Avançado (Efeitos CRT, Glitch, Scanlines, Glassmorphism).
+- Ícones: Lucide-React.
+- Backend/DB: Supabase (PostgreSQL + RLS + Auth).
+
+3. PRINCIPAIS FUNÇÕES
+- RANKING GLOBAL: Ranking em tempo real de todos os caçadores cadastrados, 
+  consumindo dados sincronizados do banco de dados Supabase.
+- FICHAS DE TREINO (DUNGEONS): Planilhas estruturadas para Iniciantes, 
+  Intermediários e Avançados, com foco em progressão de volume.
+- SELEÇÃO DE CLASSE: Sistema onde o usuário escolhe entre Guerreiro, 
+  Assassino, Mago, Tanque ou Curandeiro, definindo seu caminho de evolução.
+- SISTEMA DE ATRIBUTOS: Evolução dinâmica de força, agilidade, vitalidade 
+  e hipertrofia com base no volume de treino e cardio.
+- DAILY QUESTS: Quists diárias que recompensam o usuário com XP.
+- HUD ELITE: Interface inspirada em jogos, com sidebar responsiva, 
+  efeitos de scanline digital e design glassmorphism premium.
+
+4. ARQUITETURA DE DADOS
+- O sistema é Offline-First: salva tudo no computador do usuário e 
+  tenta sincronizar com o servidor Supabase sempre que houver mudanças.
+- Segurança: Utiliza Row Level Security (RLS) no Supabase para garantir 
+  que um caçador não altere os dados de outro.
+
+5. COMANDOS ÚTEIS
+- npm install: Instala as dependências.
+- npm run dev: Inicia o servidor local.
+- npm run build: Prepara o sistema para produção/deploy.
+
+==========================================================
+DESPERTE O SEU POTENCIAL. O SISTEMA ESTÁ VIVO.
+==========================================================

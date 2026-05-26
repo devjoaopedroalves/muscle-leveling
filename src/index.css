@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+:root {
+  --bg-deep: #080810;
+  --bg-card: rgba(16, 16, 24, 0.8);
+  --purple-glow: #aa3bff;
+  --purple-neon: #c084fc;
+  --gold-rank: #ffd700;
+  --text-main: #f3f4f6;
+  --text-dim: #9ca3af;
+  --border-glow: rgba(170, 59, 255, 0.3);
+  
+  font-family: 'Rajdhani', sans-serif;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-deep);
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(170, 59, 255, 0.1) 0%, transparent 50%),
+    linear-gradient(to bottom, #080810, #0a0a14);
+  color: var(--text-main);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Super Premium Hunter HUD Styles */
+:root {
+  --neon-glow: 0 0 15px rgba(170, 59, 255, 0.5);
+  --gold-glow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 50% 50%, rgba(170, 59, 255, 0.05) 0%, transparent 70%),
+    linear-gradient(rgba(18, 16, 16, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 16, 16, 0.1) 1px, transparent 1px);
+  background-size: 100% 100%, 20px 20px, 20px 20px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Glitch Effect for Important Elements */
+.glitch-text {
+  position: relative;
+  animation: glitch 5s infinite;
+}
+
+@keyframes glitch {
+  0% { transform: translate(0); }
+  1% { transform: translate(-2px, 2px); filter: hue-rotate(90deg); }
+  2% { transform: translate(2px, -2px); filter: hue-rotate(180deg); }
+  3% { transform: translate(0); filter: none; }
+}
+
+/* Advanced Card Style */
+.status-card {
+  background: rgba(10, 10, 18, 0.7);
+  border: 1px solid rgba(170, 59, 255, 0.15);
+  box-shadow: 
+    0 10px 40px rgba(0, 0, 0, 0.8),
+    inset 0 0 20px rgba(170, 59, 255, 0.05);
+  clip-path: polygon(
+    0 0, 
+    calc(100% - 15px) 0, 100% 15px, 
+    100% 100%, 
+    15px 100%, 0 calc(100% - 15px)
+  );
+  overflow: visible;
+}
+
+.status-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(135deg, transparent 50%, rgba(170, 59, 255, 0.4) 50%);
+  pointer-events: none;
+}
+
+/* HUD Labels and Numbers */
+.hud-label {
+  font-family: 'Rajdhani', sans-serif;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  text-shadow: var(--neon-glow);
+}
+
+.numeric-display {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 2.5rem;
+  line-height: 1;
+  background: linear-gradient(to bottom, #fff, #9ca3af);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.2));
+}
+
+/* Elite Navigation */
+nav {
+  background: rgba(8, 8, 12, 0.95) !important;
+  border-top: 2px solid var(--purple-neon) !important;
+  box-shadow: 0 -10px 30px rgba(170, 59, 255, 0.1);
+}
+
+.nav-link-active {
+  color: var(--purple-neon);
+  filter: drop-shadow(0 0 10px var(--purple-glow));
+}
+
+/* Page Transitions */
+.page-enter {
+  animation: slideIn 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Specialized Buttons */
+.btn-hunter {
+  background: transparent;
+  border: 1px solid var(--purple-neon);
+  color: var(--purple-neon);
+  padding: 10px 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s;
+}
+
+.btn-hunter:hover {
+  background: var(--purple-neon);
+  color: black;
+  box-shadow: 0 0 30px var(--purple-glow);
+}
+
+/* Progress Bars Expansion */
+.xp-bar-container {
+  border: 1px solid rgba(170, 59, 255, 0.3);
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2px;
+}
+
+.xp-bar-fill {
+  background: repeating-linear-gradient(
+    45deg,
+    #6d28d9,
+    #6d28d9 10px,
+    #aa3bff 10px,
+    #aa3bff 20px
+  );
+  transition: width 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
