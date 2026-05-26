@@ -2,7 +2,6 @@
 
 Bem-vindo ao **SISTEMA DE NIVELAMENTO MUSCULAR**, uma plataforma fitness de elite inspirada no universo de *Solo Leveling*. Este sistema transforma seus treinos em missões de rank, permitindo que você suba de nível, desbloqueie classes e compita no ranking global de caçadores.
 
-![Project Preview](https://raw.githubusercontent.com/username/project/main/preview.png) *(Imagem Ilustrativa)*
 
 ## 🚀 FUNCIONALIDADES CHAVE
 
@@ -38,7 +37,7 @@ Bem-vindo ao **SISTEMA DE NIVELAMENTO MUSCULAR**, uma plataforma fitness de elit
 
 ### 1. Clonar e Instalar
 ```bash
-git clone https://github.com/seu-usuario/muscle-leveling.git
+git clone https://github.com/devjoaopedroalves/muscle-leveling
 cd muscle-leveling
 npm install
 ```
